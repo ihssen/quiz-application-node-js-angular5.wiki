@@ -13,6 +13,7 @@ git clone https://github.com/ihssen/quiz-application-node-js-angular5-.git
 ### run project
 1/ backend 
 - npm start  or npm run dev (if nodemon is installed) 
+
 2/ fronend
 - ng serve
 
