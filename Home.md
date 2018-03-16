@@ -5,6 +5,7 @@ git clone https://github.com/ihssen/quiz-application-node-js-angular5-.git
 1/ backend
 - cd backquiz
 - npm install
+
 2/ frontend
 - cd frontquiz
 - npm install
