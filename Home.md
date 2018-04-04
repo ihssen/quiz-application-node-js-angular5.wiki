@@ -24,6 +24,5 @@ git clone https://github.com/ihssen/quiz-application-node-js-angular5-.git
 
 3/ add your email & password for sending emails in /backquizz/.env
 
-email= `your email`
-
-password=<your email password>
+`email= <your-email>`
+`password=<your password email>`
